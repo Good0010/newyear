@@ -1,0 +1,17 @@
+{
+  "name": "new-year-telegram-wish-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot and Google-login web app for personalized New Year wishes",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "cookie-session": "^2.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "helmet": "^8.0.0"
+  }
+}
